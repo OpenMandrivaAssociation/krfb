@@ -48,6 +48,8 @@ BuildRequires:	cmake(KF6StatusNotifierItem)
 BuildRequires:	cmake(PlasmaWaylandProtocols)
 BuildRequires:	cmake(KPipeWire) < 6.27.60
 BuildRequires:	cmake(KWayland)
+BuildRequires:	cmake(Qt6WaylandScannerTools)
+BuildRequires:	cmake(Qt6GuiPrivate)
 BuildSystem:	cmake
 BuildOption:	-DKDE_INSTALL_USE_QT_SYS_PATHS:BOOL=ON
 # Remove remnants of Plasma 5
