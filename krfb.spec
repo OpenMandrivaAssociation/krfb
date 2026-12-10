@@ -5,7 +5,7 @@
 
 Summary:	KDE Remote Desktop Server
 Name:		krfb
-Version:	26.08.3
+Version:	26.12.0
 Release:	%{?git:0.%{git}.}1
 License:	GPLv2+
 Group:		Graphical desktop/KDE
@@ -16,7 +16,6 @@ Source0:	https://invent.kde.org/network/krfb/-/archive/%{gitbranch}/krfb-%{gitbr
 Source0:	https://download.kde.org/%{stable}/release-service/%{version}/src/krfb-%{version}.tar.xz
 %endif
 Source1:	%{name}.rpmlintrc
-Patch0:		krfb-19.04.2-menuentry.patch
 BuildRequires:	pkgconfig(libxslt)
 BuildRequires:	pkgconfig(libvncserver) >= 0.9.10
 BuildRequires:	pkgconfig(xtst)
