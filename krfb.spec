@@ -78,4 +78,5 @@ to view or even control the desktop.
 %{_datadir}/metainfo/org.kde.krfb.appdata.xml
 %{_datadir}/icons/*/*/*/krfb.*
 %{_datadir}/qlogging-categories6/krfb.categories
+%{_datadir}/config.kcfg/krfb.kcfg
 %{_libdir}/libkrfbprivate.so*
